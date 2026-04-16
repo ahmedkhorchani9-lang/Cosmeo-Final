@@ -1,0 +1,7 @@
+- [x] Move React and React-DOM to core dependencies in package.json
+- [x] Add diagnostic error-catching script to index.html
+- [x] Create public/_redirects for SPA routing on Netlify
+- [x] Update src/app/lib/supabase.ts with resilient initialization
+- [x] Run final local build verification
+- [x] Push all stabilization fixes to GitHub
+- [x] Verify live site resolution
